@@ -1,0 +1,67 @@
+/* Crypto-Only Checkout */
+.coc-badge {
+	display: inline-block;
+	min-width: 2.6em;
+	padding: 2px 7px;
+	margin: 0 3px 3px 0;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 700;
+	line-height: 1.6;
+	text-align: center;
+	color: #fff;
+	background: #5d6d7e;
+	vertical-align: middle;
+}
+.coc-btc { background: #f7931a; }
+.coc-eth { background: #627eea; }
+.coc-usdt, .coc-usdt_trc20, .coc-usdt_erc20 { background: #26a17b; }
+.coc-usdc, .coc-usdc_erc20 { background: #2775ca; }
+.coc-sol { background: linear-gradient(90deg, #9945ff, #14f195); }
+.coc-ltc { background: #345d9d; }
+.coc-xrp { background: #23292f; }
+.coc-doge { background: #c2a633; }
+.coc-bch { background: #0ac18e; }
+
+/* Product page box */
+.coc-offer {
+	margin: 18px 0;
+	padding: 14px 16px;
+	border: 2px dashed #3fb950;
+	border-radius: 8px;
+	background: #f3fbf4;
+	font-size: 14px;
+}
+.coc-offer p { margin: 0 0 6px; }
+.coc-offer__title { font-weight: 700; color: #1a7f37; font-size: 16px; }
+.coc-offer__small { font-size: 13px; color: #555; }
+
+/* Checkout coin picker */
+.coc-coins { list-style: none; margin: 10px 0 0; padding: 0; }
+.coc-coins li { margin: 0 0 6px; }
+.coc-coins label { display: flex; align-items: center; gap: 8px; cursor: pointer; padding: 8px 10px; border: 1px solid #e2e2e2; border-radius: 6px; background: #fff; }
+.coc-coins input:checked + .coc-badge { box-shadow: 0 0 0 2px #fff, 0 0 0 4px #115087; }
+.coc-coins small { color: #777; margin-left: auto; }
+.coc-remove { font-size: 12px; margin-left: 6px; color: #b42318; }
+
+/* Payment box after the order */
+.coc-payment {
+	margin: 24px 0;
+	padding: 20px;
+	border: 1px solid #d0d7de;
+	border-left: 5px solid #115087;
+	border-radius: 6px;
+	background: #f8fafc;
+}
+.coc-payment h2 { margin-top: 0; }
+.coc-table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+.coc-table th { width: 140px; text-align: left; padding: 8px; vertical-align: top; color: #555; }
+.coc-table td { padding: 8px; word-break: break-all; }
+.coc-table code, .coc-amount { font-size: 15px; background: #fff; padding: 4px 8px; border: 1px solid #e1e4e8; border-radius: 4px; }
+[data-copy] { cursor: pointer; }
+.coc-copy { margin-left: 8px; font-size: 12px; padding: 3px 9px; border: 1px solid #115087; color: #115087; background: #fff; border-radius: 4px; cursor: pointer; }
+.coc-copy.is-done { background: #115087; color: #fff; }
+.coc-note { font-size: 13px; color: #8a5a00; background: #fff8e6; padding: 8px 10px; border-radius: 4px; }
+.coc-ok { color: #1a7f37; }
+.coc-txid-form { margin-top: 14px; }
+.coc-txid-form input[type="text"] { width: 100%; margin: 6px 0 10px; }
